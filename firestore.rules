@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /ratings/{ratingId} {
+      allow read, write: if true;
+    }
+    match /wali_kelas/{classId} {
+      allow read, write: if true;
+    }
+    match /class_bg_colors/{classId} {
+      allow read, write: if true;
+    }
+    match /classroom_layouts/{classId} {
+      allow read, write: if true;
+    }
+    match /app_settings/{documentId} {
+      allow read, write: if true;
+    }
+  }
+}

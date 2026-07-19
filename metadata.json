@@ -1,0 +1,6 @@
+{
+  "name": "SIPANDU Sistem Pantau dan Manajemen Kelas Terstruktur",
+  "description": "Aplikasi penilaian kebersihan dan kerapian kelas interaktif dengan dashboard analitik harian, mingguan, bulanan, dan tahunan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
